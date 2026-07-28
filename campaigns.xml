@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<campaigns>
+  <campaign id="c1" category="water">
+    <title>Clear the Millbrook Culverts</title>
+    <description>Six road culverts in the Millbrook watershed are choked with debris, blocking spawning runs for native trout. We're clearing them before the fall migration.</description>
+    <goal currency="USD">18000</goal>
+    <raised currency="USD">11450</raised>
+    <location>Millbrook Watershed</location>
+    <urgency>high</urgency>
+  </campaign>
+  <campaign id="c2" category="water">
+    <title>Riverbank Replanting — Eastfork</title>
+    <description>Erosion has stripped a mile of the Eastfork's bank of root cover. We're planting willow and sedge to hold the soil and cool the water for fish.</description>
+    <goal currency="USD">9500</goal>
+    <raised currency="USD">9500</raised>
+    <location>Eastfork River</location>
+    <urgency>funded</urgency>
+  </campaign>
+  <campaign id="c3" category="wildlife">
+    <title>Otter Corridor Cameras</title>
+    <description>River otters are returning to the basin after forty years. We're installing monitoring cameras along a five-mile corridor to track their comeback and protect denning sites.</description>
+    <goal currency="USD">6200</goal>
+    <raised currency="USD">2100</raised>
+    <location>Lower Basin</location>
+    <urgency>medium</urgency>
+  </campaign>
+  <campaign id="c4" category="wildlife">
+    <title>Heron Rookery Buffer</title>
+    <description>A great blue heron rookery on Sparrow Island needs a protected buffer zone before nesting season begins in March.</description>
+    <goal currency="USD">4300</goal>
+    <raised currency="USD">1890</raised>
+    <location>Sparrow Island</location>
+    <urgency>high</urgency>
+  </campaign>
+  <campaign id="c5" category="community">
+    <title>Neighborhood Rain Gardens</title>
+    <description>We're helping twelve households install rain gardens that catch stormwater before it carries street pollution into the creek.</description>
+    <goal currency="USD">7800</goal>
+    <raised currency="USD">3420</raised>
+    <location>Cedar Street Neighborhood</location>
+    <urgency>medium</urgency>
+  </campaign>
+  <campaign id="c6" category="community">
+    <title>River Rangers Youth Program</title>
+    <description>A summer program that pays local teens to monitor water quality and lead school field trips along the river trail.</description>
+    <goal currency="USD">15000</goal>
+    <raised currency="USD">6700</raised>
+    <location>Countywide</location>
+    <urgency>low</urgency>
+  </campaign>
+  <campaign id="c7" category="advocacy">
+    <title>Watershed Policy Fund</title>
+    <description>Legal and research support to push for stronger buffer-zone protections in the county's next land-use plan.</description>
+    <goal currency="USD">12000</goal>
+    <raised currency="USD">4050</raised>
+    <location>County-wide</location>
+    <urgency>medium</urgency>
+  </campaign>
+</campaigns>
